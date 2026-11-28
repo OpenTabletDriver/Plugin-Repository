@@ -2,12 +2,12 @@
     "Name": "Windows Pen Pointer",
     "Owner": "Kuuuube",
     "Description": "Basic Windows Ink Output Mode",
-    "PluginVersion": "0.5.3",
+    "PluginVersion": "0.5.6",
     "SupportedDriverVersion": "0.6.8.0",
     "RepositoryUrl": "https://github.com/Kuuuube/VoiDPlugins",
-    "DownloadUrl": "https://github.com/Kuuuube/VoiDPlugins/releases/download/0.5.3/WindowsPenPointer.zip",
+    "DownloadUrl": "https://github.com/Kuuuube/VoiDPlugins/releases/download/0.5.6/WindowsPenPointer.zip",
     "CompressionFormat": "zip",
-    "SHA256": "af51cb75bd7d6cb6f7a9dfb678d99b14a052400b29fb87459ffde5893f0a3c6e",
+    "SHA256": "10674a933b2048dfae220dea127b35e424a8fd1bf40f6c1dd76ce6ec3447adde",
     "WikiUrl": "https://github.com/Kuuuube/VoiDPlugins/wiki/WindowsPenPointer",
     "LicenseIdentifier": "GPL-3.0-only"
 }
