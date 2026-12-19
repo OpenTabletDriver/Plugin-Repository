@@ -2,12 +2,12 @@
     "Name": "The Saturn Collection",
     "Owner": "shreddism",
     "Description": "The Enhanced Plugin Experience.\n - Configurable antichatter with virtually 0 latency\n - Non-smoothing noise reduction for high report rate modded tablets\n - Output mode with a real-time movable area\n ...and more!",
-    "PluginVersion": "1.2.2.0",
+    "PluginVersion": "1.3.0.1",
     "SupportedDriverVersion": "0.6.6.2",
     "RepositoryUrl": "https://github.com/shreddism/TheSaturnCollection",
-    "DownloadUrl": "https://github.com/shreddism/TheSaturnCollection/releases/download/1.2.2.0/Saturn.zip",
+    "DownloadUrl": "https://github.com/shreddism/TheSaturnCollection/releases/download/1.3.0.1/Saturn.zip",
     "CompressionFormat": "zip",
-    "SHA256": "db5b4ba06c6ca738e3a42d9b2903713ad18a458c175227d5ca437ef817467a83",
-    "WikiUrl": "https://github.com/shreddism/TheSaturnCollection/blob/main/README.md",
+    "SHA256": "8da02b6d72525428f9647377a19bb52637ce81b9030972708d7889b239bc329b",
+    "WikiUrl": "https://github.com/shreddism/TheSaturnCollection/wiki",
     "LicenseIdentifier": "GPL-3.0-only"
 }
