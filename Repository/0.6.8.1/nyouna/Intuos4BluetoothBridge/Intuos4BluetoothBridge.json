@@ -1,13 +1,13 @@
 {
     "Name": "Intuos4 Bluetooth Bridge",
     "Owner": "nyouna",
-    "Description": "Adds Bluetooth support for the Wacom Intuos4 Wireless (PTK-540WL) on macOS.",
-    "PluginVersion": "1.1.0.0",
+    "Description": "Bluetooth, button displays, and Wacom-style button and wheel functions for the Wacom Intuos4 Wireless (PTK-540WL) on macOS.",
+    "PluginVersion": "1.2.0.0",
     "SupportedDriverVersion": "0.6.8.1",
     "RepositoryUrl": "https://github.com/nyouna/Intuos4BluetoothBridge",
-    "DownloadUrl": "https://github.com/nyouna/Intuos4BluetoothBridge/releases/download/v1.1.0/Intuos4BluetoothBridge.zip",
+    "DownloadUrl": "https://github.com/nyouna/Intuos4BluetoothBridge/releases/download/v1.2.0/Intuos4BluetoothBridge.zip",
     "CompressionFormat": "zip",
-    "SHA256": "d4b71291ae9555521e112f67a39ff893b3d29a76f79a32e4db557ca64be87448",
+    "SHA256": "39eab4df7581699e327e6919825bea4675ba1b5199082036929afe55345965c2",
     "WikiUrl": "https://github.com/nyouna/Intuos4BluetoothBridge/blob/main/README.md",
     "LicenseIdentifier": "MIT"
 }
