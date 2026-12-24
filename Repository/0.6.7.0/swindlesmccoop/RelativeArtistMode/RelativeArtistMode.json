@@ -1,0 +1,13 @@
+{
+    "Name": "Relative Artist Mode",
+    "Owner": "swindlesmccoop",
+    "Description": "Linux output mode that moves the cursor like Relative Mode while keeping pen pressure, tilt, and the eraser.",
+    "PluginVersion": "1.0.0.0",
+    "SupportedDriverVersion": "0.6.7.0",
+    "RepositoryUrl": "https://github.com/swindlesmccoop/RelativeArtistMode",
+    "DownloadUrl": "https://github.com/swindlesmccoop/RelativeArtistMode/releases/download/1.0.0.0/RelativeArtist-1.0.0.0.zip",
+    "CompressionFormat": "zip",
+    "SHA256": "4bd53ddfd765171a53c476c28c0619980d0937041b1ddaa50a78ad1055a5a3f3",
+    "WikiUrl": "https://github.com/swindlesmccoop/RelativeArtistMode/blob/master/README.md",
+    "LicenseIdentifier": "GPL-3.0-only"
+}
