@@ -2,12 +2,12 @@
     "Name": "Intuos4 Companion",
     "Owner": "yonote-org",
     "Description": "Bluetooth, button displays, and Wacom-style button and wheel functions for the Wacom Intuos4 Wireless (PTK-540WL) on macOS.",
-    "PluginVersion": "2.1.2.0",
+    "PluginVersion": "2.1.3.0",
     "SupportedDriverVersion": "0.6.8.1",
     "RepositoryUrl": "https://github.com/yonote-org/Intuos4Companion",
-    "DownloadUrl": "https://github.com/yonote-org/Intuos4Companion/releases/download/v2.1.2/Intuos4Companion.zip",
+    "DownloadUrl": "https://github.com/yonote-org/Intuos4Companion/releases/download/v2.1.3/Intuos4Companion.zip",
     "CompressionFormat": "zip",
-    "SHA256": "ecd8fdc0aa77576b8957c933b882ed3d76f799bf0f9bf16af0578384020e6280",
+    "SHA256": "b28168155aa8cabe6c44a13f19728ed08d1110b1afe0e4517ad223e01a9c8987",
     "WikiUrl": "https://github.com/yonote-org/Intuos4Companion/blob/main/README.md",
     "LicenseIdentifier": "MIT"
 }
